@@ -1,4 +1,3 @@
-# Installation
 1. Click the **Clone or download** button and save the zip file to your harddrive, but do not unzip it.
 2. Open up Blender and hit Ctrl+Alt+U or click _File_ -> _User Preferences_
 3. Click _Add-ons_
