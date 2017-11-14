@@ -1,45 +1,63 @@
 # Usage
 
-Click _Add_ -> _Mesh_ -> _Elliptic Torus_ or press Shift+A followed by M then click _Elliptic Torus_.  
+Click _Add_ -> _Mesh_ -> _Elliptic Torus_ or press Shift+A followed by M then click _Elliptic Torus_.
+
 This creates an elliptic torus with the cross-section correctly following the ellipse. It does so by calculating the normal of the ellipse and rotating the cross-section accordingly.
 
 ## Settings
-_Ring's Semi-Axes_ is a 2D vector with the length of the ring's semi-axes.  
-_Ring Segments_ is the number of segements into which the ring is divided.  
-_Ring Spacing_ defines how to calculate the distance between the the cross-sections along the ring.  
-_Cross-Section's Semi-Axes_ is a 2D vector with the length of the ring's semi-axes.  
-_Cross-Section Segments_ is the number of segements into which the cross-section is divided.  
-_Cross-Section Twists_ is the number of twists to do along the ring.  
-_Twist Amplitude_ is the angle that each twist represents. Playing with this if the twist type is set to linear will cause an abrupt twist at the bridging between the first and the last cross-section, unless 
-_Twist Type_ sets the algorithm to use for calculating the twists.  
-_Cross-Section Initial Twist_ rotates the cross-section on the Y axis **before** aligning it with the ring's normal and moving it to its position. This is the starting rotation, from which the twisting is calculated.  
-_Cross-Section Spacing_ defines how to calculate the distance between the vertices of the cross-section.  
-_Tube Thickness Method_ defines how to calculate the tube thickness.  
-
-Setting the major and minor semi-axes to the same value, makes a circle.
-
-Setting the major semi-axis to a smaller value than the minor semi-axis is perfectly fine. While semantically an error, it doesn't pose a mathematical problem; if you do this with the ring, it will be stretched on the Y axis rather than on the X axis, and if you do this on the cross-section, it will be taller than it is wide.
+##### Ring Semi-Axes
+This is a 2D vector with the length of the ring's semi-axes. Setting both to the same value makes a circle. The upper value is for the semi-axis aligned with the X axis and the lower value is for the semi-axis aligned with the Y axis.
+##### Ring Segments
+This is the number of segements into which the ring is divided.
+##### Ring Spacing
+Method to use to calculate the distance between the the cross-sections along the ring.
+##### Cross-Section Semi-Axes
+This is a 2D vector with the length of the ring's semi-axes. Setting both to the same value makes a circle. The upper value is for the semi-axis lying on the XY plane and the lower value is for the semi-axis parallel to the Z axis
+##### Cross-Section Segments
+This is the number of segements into which the cross-section is divided.
+##### Cross-Section Twists
+This is the number of twists to do along the ring.
+##### Twist Amplitude
+This is the angle that each twist represents.
+##### Twist Type
+Sets the algorithm to use for calculating the twists.
+##### Cross-Section Initial Twist
+Rotates the cross-section by this angle on the Y axis **before** aligning it with the ring's normal and moving it to its position. This is the starting rotation, from which the twisting is calculated.
+##### Cross-Section Spacing
+Method to use to calculate the distance between the vertices of the cross-section.
+##### Tube Thickness Method
+Method to use to calculate the thickness of the tube.
 
 ## Spacing
-Equal Area spacing just uses the standard equations for an ellipse, which cause the sectors of the ellipse to have an equal area.  
-Equiangular Normal places the vertices of the ellipse such that the angle between the normals to the ellipse is constant.  
-Equirectangular Radius places vertices of the ellipse the such that the angle between the radii is constant.  
-[SciPy] Equal Arc Length places the vertices of the ellipse at (roughly) equal distance along the limit curve's arc length. This is a bit slow, however, calculating the arc length is non-trivial, though I have optimised it quite a bit.
+##### Equal Area
+This uses the standard equations for an ellipse, which cause the sectors of the ellipse to have an equal area.  
+##### Equiangular Normal
+This places the vertices of the ellipse such that the angle between the normals to the ellipse is constant.  
+##### Equirectangular Radius
+This places vertices of the ellipse the such that the angle between the radii is constant.  
+##### Equal Arc Length
+**[depends on Scipy]** This places the vertices of the ellipse at equal distance along the limit curve's arc length. This is a bit slow, however, calculating the arc length is non-trivial, though I have optimised it quite a bit.
 
 ## Twisting
 Causes the torus to be twisted. This is calculated as if the distance between two adjacent cross-sections is constant along the circumference of the ring, so the appearance is affected by the ring spacing of the ring.
 
 ### Twist Type
-Linear increases the twist linearly between each cross-section.  
-Sinusoidal twists back and forth like a sine wave along the tube.  
-Cardinal Sin (un-normalized) twists back and forth like a sinc function (sin(_x_)/_x_).  
-Cardinal Sine (normalized) twists back and forth like a normalized sinc function (sin(<_pi_>x<_x_>)/(<_pi_>x<_x_>)).
+##### Linear
+Increases the twist linearly between each cross-section.  
+##### Sinusoidal
+Twists back and forth like a sine wave along the tube.  
+##### Cardinal Sine (un-normalized)
+Twists back and forth like a sinc function (sin(_x_)/_x_).  
+##### Cardinal Sine (normalized)
+Twists back and forth like a normalized sinc function (sin(<_pi_>x<_x_>)/(<_pi_>x<_x_>)).
 
 ### Twist amplitude
 If you set the twist type to linear, you need to make sure <_number of twists_>x<_amplitude_> is divisible by 180 (if using degrees) or pi (if using radians), or you will see an abrupt twist where the first and last cross-sections are bridged together.
 
 ## Tube thickness
-Equal Cross-Sections leaves the cross-sections at the size defined by the cross-section axes settings. However, if the ring is highly eccentric and/or has a very low segment count, this will cause the tube to be visibly thinner near accute angles and visibly thicker near obtuse angles.  
-Constant Tube Thickness scales the cross-sections to accommodate for the varying thickness with highly eccentric rings and rings with a low segment count. However, if you then subdivide using a smoothing algorithm like Catmull-Clark, this may backfire and actually make the tube visibly thicker at accute angles and visible thinner at obtuse angles.
+##### Equal Cross-Sections
+Leaves the cross-sections at the size defined by the cross-section axes settings. However, if the ring is highly eccentric and/or has a very low segment count, this will cause the tube to be visibly thinner near accute angles and visibly thicker near obtuse angles.
+##### Constant Tube Thickness
+Scales the cross-sections to accommodate for the varying thickness with highly eccentric rings and rings with a low segment count. However, if you then subdivide using a smoothing algorithm like Catmull-Clark, this may backfire and actually make the tube visibly thicker at accute angles and visible thinner at obtuse angles.
 
 I've not been able to find an all purpose algorithm, and these are the best I've been able to come up with so far. You need to choose on a case by case basis.
