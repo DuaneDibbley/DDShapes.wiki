@@ -29,14 +29,16 @@ Method to use to calculate the distance between the vertices of the cross-sectio
 Method to use to calculate the thickness of the tube.
 
 ## Spacing
-##### Equal Area
+##### Standard Ellipse Equations
 This uses the standard equations for an ellipse, which cause the sectors of the ellipse to have an equal area.  
 ##### Equiangular Normal
 This places the vertices of the ellipse such that the angle between the normals to the ellipse is constant.  
 ##### Equirectangular Radius
-This places vertices of the ellipse the such that the angle between the radii is constant.  
+This places vertices of the ellipse the such that the angle between the radii is constant.
+##### Equal Edge Length
+**[depends on SciPy]** Place the points on the ellipse such that all edges are of equal length. This may be a bit slow.
 ##### Equal Arc Length
-**[depends on Scipy]** This places the vertices of the ellipse at equal distance along the limit curve's arc length. This is a bit slow, however, calculating the arc length is non-trivial, though I have optimised it quite a bit.
+**[depends on Scipy]** This places the vertices of the ellipse at equal distance along the limit curve's arc length. This may be a bit slow.
 
 ## Twisting
 Causes the torus to be twisted. This is calculated as if the distance between two adjacent cross-sections is constant along the circumference of the ring, so the appearance is affected by the ring spacing of the ring.
