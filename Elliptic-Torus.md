@@ -41,7 +41,7 @@ This places vertices of the ellipse the such that the angle between the radii is
 **[depends on Scipy]** This places the vertices of the ellipse at equal distance along the limit curve's arc length. This may be a bit slow.
 
 ## Twisting
-Causes the torus to be twisted. This is calculated as if the distance between two adjacent cross-sections is constant along the circumference of the ring, so the appearance is affected by the ring spacing of the ring.
+Causes the torus to be twisted. This is calculated as if the distance between two adjacent cross-sections is constant along the circumference of the ring, so the appearance is affected by the ring spacing.
 
 ### Twist Type
 ##### Linear
