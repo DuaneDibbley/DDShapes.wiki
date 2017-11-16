@@ -3,6 +3,6 @@
 3. Click _Add-ons_
 4. Click _Install Add-on from File..._
 5. Select the file you downloaded in step 1 and click _Install Add-on from File..._
-6. The name _Add Mesh: Tori_ should appear in the list of add-ons. Click the check box next to it, to enable it.
+6. The name _Add Mesh: DD Shapes_ should appear in the list of add-ons. Click the check box next to it, to enable it.
 7. _(Optional):_ To make the change persist, click _Save User Settings_
 8. Close the user preferences window.
