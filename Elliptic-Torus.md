@@ -48,6 +48,7 @@ Causes the torus to be twisted. This is calculated as if the distance between tw
 Increases the twist linearly between each cross-section.  
 ##### Sinusoidal
 Twists back and forth like a sine wave along the tube.  
+Please note that with this twist type, some combinations of number of ring segments and number of twists will result in no twist, as the cross-sections will all be placed where the twist is 0.0.
 ##### Cardinal Sine (un-normalized)
 Twists back and forth like a sinc function (sin(_x_)/_x_).  
 ##### Cardinal Sine (normalized)
