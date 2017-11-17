@@ -2,7 +2,7 @@
 
 Click _Add_ -> _Mesh_ -> _Elliptic Torus_ or press Shift+A followed by M then click _Elliptic Torus_.
 
-This creates an elliptic torus with the cross-section correctly following the ellipse. It does so by calculating the normal of the ellipse and rotating the cross-section accordingly.
+This creates an elliptic torus with the cross-section correctly following the ellipse. It does so by calculating the vertex normals to the ellipse and rotating the cross-section accordingly.
 
 ## Settings
 ##### Ring Semi-Axes
@@ -16,7 +16,7 @@ This is a 2D vector with the length of the ring's semi-axes. Setting both to the
 ##### Cross-Section Segments
 This is the number of segements into which the cross-section is divided.
 ##### Cross-Section Twists
-This is the number of twists to do along the ring.
+This is the number of twists that the tube does when travelling along the ring.
 ##### Twist Amplitude
 This is the angle that each twist represents.
 ##### Twist Type
@@ -30,11 +30,11 @@ Method to use to calculate the thickness of the tube.
 
 ## Spacing
 ##### Standard Ellipse Equations
-This uses the standard equations for an ellipse, which cause the sectors of the ellipse to have an equal area.  
+This uses the standard equations for an ellipse, which cause the sectors of the ellipse to have an equal area.
 ##### Equiangular Normal
-This places the vertices of the ellipse such that the angle between the normals to the ellipse is constant.  
+This places the vertices of the ellipse such that the angle between the normals to the ellipse is constant.
 ##### Equirectangular Radius
-This places vertices of the ellipse the such that the angle between the radii is constant.
+This places vertices of the ellipse such that the angle between the radii is constant.
 ##### Equal Edge Length
 **[depends on SciPy]** Place the points on the ellipse such that all edges are of equal length. This may be a bit slow.
 ##### Equal Arc Length
