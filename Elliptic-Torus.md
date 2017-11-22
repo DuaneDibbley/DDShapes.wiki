@@ -1,6 +1,6 @@
 # Usage
 
-Click _Add_ -> _Mesh_ -> _Elliptic Torus_ or press Shift+A followed by M then click _Elliptic Torus_.
+Click _Add_ -> _Mesh_ -> _DD Shapes_ -> _Tori_ -> _Elliptic Torus_ or press Shift+A followed by M then click _DD Shapes_ -> _Tori_ -> _Elliptic Torus_.
 
 This creates an elliptic torus with the cross-section correctly following the ellipse. It does so by calculating the vertex normals to the ellipse and rotating the cross-section accordingly.
 
