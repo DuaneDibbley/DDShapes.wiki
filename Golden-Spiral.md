@@ -1,0 +1,19 @@
+# Usage
+
+Click Click _Add_ -> _Mesh_ -> _DD Shapes_ -> _Spirals_ -> _Golden Spiral_  or press Shift+A followed by M then click _DD Shapes_ -> _Spirals_ -> _Golden Spiral_.
+
+This creates a golden spiral with circular cross-sections aligned with the normals to the base spiral. It can optionally twist the cross-sections in increments of 90 degrees per 90 degree turn of the spiral. To prevent it from growing to insane sizes, it spirals inwards.
+
+## Settings
+##### Turns
+The number of 90 degree turns.
+##### Resolution
+The number of segments per 90 degree turn
+##### Initial Radius
+The initial radius of the base spiral
+##### Cross-Section Segments
+The number of segments into which the cross-sections are divided
+##### Cross-Section Twists
+The number of 90 degree twists of the cross-sections per 90 degree turn of the base spiral
+##### Thickness Scaling
+The ratio between the cross-section radius and the spiral radius
