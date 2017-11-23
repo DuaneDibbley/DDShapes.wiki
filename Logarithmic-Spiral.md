@@ -1,6 +1,6 @@
 # Usage
 
-Click Click _Add_ -> _Mesh_ -> _DD Shapes_ -> _Spirals_ -> _Golden Spiral_  or press Shift+A followed by M then click _DD Shapes_ -> _Spirals_ -> _Logarithmic Spiral_.
+Click Click _Add_ -> _Mesh_ -> _DD Shapes_ -> _Spirals_ -> _Logarithmic Spiral_  or press Shift+A followed by M then click _DD Shapes_ -> _Spirals_ -> _Logarithmic Spiral_.
 
 This creates a golden spiral with circular cross-sections aligned with the normals to the base spiral. It can optionally twist the cross-sections in increments of 90 degrees per 90 degree turn of the spiral. To prevent it from growing to insane sizes, it spirals inwards.
 
