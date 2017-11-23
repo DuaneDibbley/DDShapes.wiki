@@ -15,5 +15,5 @@ For information on how to get SciPy to work in Blender, take a look at [Using 3r
 2.1.3.1 [Twist type](https://github.com/DuaneDibbley/DDShapes/wiki/Elliptic-Torus#twist-type)  
 2.1.3.2 [Twist amplitude](https://github.com/DuaneDibbley/DDShapes/wiki/Elliptic-Torus#twist-amplitude)  
 2.1.4 [Tube thickness](https://github.com/DuaneDibbley/DDShapes/wiki/Elliptic-Torus#tube-thickness)  
-2.2 [Golden Spiral](https://github.com/DuaneDibbley/DDShapes/wiki/Golden-Spiral)  
-2.2.1 [Settings](https://github.com/DuaneDibbley/DDShapes/wiki/Golden-Spiral#settings)  
+2.2 [Logarithmic Spiral](https://github.com/DuaneDibbley/DDShapes/wiki/Logarithmic-Spiral)  
+2.2.1 [Settings](https://github.com/DuaneDibbley/DDShapes/wiki/Logarithmic-Spiral#settings)  
