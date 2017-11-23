@@ -8,11 +8,13 @@ This creates a golden spiral with circular cross-sections aligned with the norma
 ##### Turns
 The number of 90 degree turns.
 ##### Resolution
-The number of segments per 90 degree turn
+The number of segments per 90 degree turn.
 ##### Initial Radius
-The initial radius of the base spiral
+The initial radius of the base spiral.
 ##### Radius Scaling
-The factor by which to decrease the radius for each 90 degree turn
+The factor by which to decrease the radius for each 90 degree turn.  
+As the default is to spiral inwards, a value greater than 1 will gradually shrink the radius, i.e. spiral inwards, while a value less than 1 will gradually grow the radius, i.e. spiral outwards.  
+A value of exactly 1 combined with a _Turns_ value of 4 will result in a torus, though its endpoints will not be bridged.
 ##### Cross-Section Segments
 The number of segments into which the cross-sections are divided
 ##### Cross-Section Twists
