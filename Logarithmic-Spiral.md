@@ -21,3 +21,5 @@ The number of segments into which the cross-sections are divided
 The number of 90 degree twists of the cross-sections per 90 degree turn of the base spiral
 ##### Thickness Scaling
 The ratio between the cross-section radius and the spiral radius
+##### Cap Fill Type
+Fill the first and last cross-section with n-gons, triangle fans or not at all
