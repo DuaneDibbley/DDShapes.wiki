@@ -22,7 +22,7 @@ The amount of twisting of the cross-sections per 90 degree turn of the base spir
 ##### Minimum Thickness
 A value that will be added to the value calculated from Thickness Scaling.  
 For constant thickness, set this to the desired thickness and Thickness Scaling to 0.0.  
-If Thickness Scaling is non-zero, Minimum Thickness will never be reached (technically the thickness will tend to Minimum Thickness as the number of turns approaches infinity).
+If Thickness Scaling is non-zero, Minimum Thickness will never be reached (technically the thickness will tend to Minimum Thickness as the number of turns approaches infinity).  
 If set to high, there will be self-intersections.
 ##### Thickness Scaling
 The ratio between the cross-section radius and the spiral radius.
