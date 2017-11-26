@@ -19,6 +19,11 @@ A value of exactly 1 combined with a _Turns_ value of 4 will result in a torus, 
 The number of segments into which the cross-sections are divided.
 ##### Cross-Section Twists
 The amount of twisting of the cross-sections per 90 degree turn of the base spiral.
+##### Minimum Thickness
+A value that will be added to the value calculated from Thickness Scaling.  
+For constant thickness, set this to the desired thickness and Thickness Scaling to 0.0.  
+If Thickness Scaling is non-zero, Minimum Thickness will never be reached (technically the thickness will tend to Minimum Thickness as the number of turns approaches infinity).
+If set to high, there will be self-intersections.
 ##### Thickness Scaling
 The ratio between the cross-section radius and the spiral radius.
 ##### Cap Fill Type
